@@ -67,7 +67,12 @@ for (let i = 0; i < dataShapes.length; i++) {
 console.log(dataShapes);
 
   // TODO 3-a: add a function that handles the static display type
+  function handleStatic(data) {
+  setBackgroundWithObject(data);
+  animationDetails.displayType = 1;
+}
   
+  handleStatic(currentShapeObject);
 
   // TODO 4-a: add a function that handles the good display type
   
