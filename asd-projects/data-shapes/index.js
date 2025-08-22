@@ -45,7 +45,26 @@ dataShapes.push(shape);
 console.log(dataShapes);
 
   // TODO 2: add a new property to all data shapes
-  
+  const dataShapes = [
+  { id: 1, color: "red", shape: "circle" },
+  { id: 2, color: "blue", shape: "square" },
+  { id: 3, color: "green", shape: "triangle" },
+  { id: 4, color: "red", shape: "oval" },
+  { id: 5, color: "yellow", shape: "rectangle" },
+];
+
+for (let i = 0; i < dataShapes.length; i++) {
+  let currentShape = dataShapes[i];
+  if (currentShape.color === "red") {
+    currentShape.goodBehavior = "bounce";
+  } else if (currentShape.color === "blue") {
+    currentShape.goodBehavior = "blink";
+  } else {
+    currentShape.goodBehavior = "spin";
+  }
+}
+
+console.log(dataShapes);
 
   // TODO 3-a: add a function that handles the static display type
   
